@@ -10,4 +10,6 @@ Agenda
 2. New runtimes for CORD
 3. Any other topic
 
-Previous Meeting Recording: to be added
+Previous Meeting Recordings:
+
+1. [May 2024 Monthly Meeting](https://youtu.be/goyhFVoaE6U?feature=shared)
